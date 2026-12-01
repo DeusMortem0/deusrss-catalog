@@ -1,0 +1,1772 @@
+[
+  {
+    "id": "en-film",
+    "title": "/Film",
+    "url": "https://feeds2.feedburner.com/slashfilm",
+    "siteUrl": "https://www.slashfilm.com/",
+    "description": "Movie News and Reviews This feed is for non commercial use. Content Copyright Slashfilm.com.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-500px",
+    "title": "500px",
+    "url": "https://iso.500px.com/feed/",
+    "siteUrl": "https://iso.500px.com",
+    "description": "Culture, books, film, arts, and essays.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-a-year-of-reading-the-world",
+    "title": "A year of reading the world",
+    "url": "https://ayearofreadingtheworld.com/feed/",
+    "siteUrl": "https://ayearofreadingtheworld.com",
+    "description": "196 countries, countless stories...",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-aestas-book-blog",
+    "title": "Aestas Book Blog",
+    "url": "https://aestasbookblog.com/feed.xml",
+    "siteUrl": "https://aestasbookblog.com/",
+    "description": "Romance book reviews",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-ain-t-it-cool-news-feed",
+    "title": "Ain't It Cool News Feed",
+    "url": "https://www.aintitcool.com/node/feed/",
+    "siteUrl": "http://www.aintitcool.com/",
+    "description": "The best in movie, TV, DVD and comic book news.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-architectural-digest",
+    "title": "Architectural Digest",
+    "url": "https://www.architecturaldigest.com/feed/rss",
+    "siteUrl": "https://www.architecturaldigest.com",
+    "description": "The latest from www.architecturaldigest.com",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-book-riot",
+    "title": "BOOK RIOT",
+    "url": "https://bookriot.com/feed/",
+    "siteUrl": "https://bookriot.com/",
+    "description": "Book Recommendations and Reviews",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-comingsoon-net-movie-trailers-tv-str",
+    "title": "ComingSoon.net – Movie Trailers, TV & Streaming News, and More",
+    "url": "https://www.comingsoon.net/feed",
+    "siteUrl": "https://www.comingsoon.net/",
+    "description": "ComingSoon.net features the latest movie trailers and news, TV updates, video game reviews, anime releases, and more.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-consequence",
+    "title": "Consequence",
+    "url": "https://consequence.net/feed/",
+    "siteUrl": "https://consequence.net",
+    "description": "Music, Film, TV and Pop Culture News for the Mainstream and Underground",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-deadline",
+    "title": "Deadline",
+    "url": "https://deadline.com/feed/",
+    "siteUrl": "https://deadline.com",
+    "description": "Hollywood Entertainment Breaking News",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-design-milk",
+    "title": "Design Milk",
+    "url": "https://design-milk.com/category/architecture/feed/",
+    "siteUrl": "https://design-milk.com/category/architecture/",
+    "description": "Dedicated to modern design",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-firstshowing-net",
+    "title": "FirstShowing.net",
+    "url": "https://www.firstshowing.net/feed/",
+    "siteUrl": "https://www.firstshowing.net",
+    "description": "Connecting Hollywood with its Audience",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-indiewire",
+    "title": "IndieWire",
+    "url": "https://www.indiewire.com/feed/",
+    "siteUrl": "https://www.indiewire.com",
+    "description": "The Voice of Creative Independence",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-light-stalking",
+    "title": "Light Stalking",
+    "url": "https://www.lightstalking.com/feed/",
+    "siteUrl": "https://www.lightstalking.com/",
+    "description": "Illuminating Your Passion",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-music-business-worldwide",
+    "title": "Music Business Worldwide",
+    "url": "https://www.musicbusinessworldwide.com/feed/",
+    "siteUrl": "https://www.musicbusinessworldwide.com",
+    "description": "News, jobs and analysis for the global music industry",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-newinbooks",
+    "title": "NewInBooks",
+    "url": "https://www.newinbooks.com/feed/",
+    "siteUrl": "https://www.newinbooks.com",
+    "description": "Answering the Age old question - What are you reading?",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-petapixel",
+    "title": "PetaPixel",
+    "url": "https://petapixel.com/feed/",
+    "siteUrl": "https://petapixel.com/",
+    "description": "Photography and Camera News, Reviews, and Inspiration",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-the-architect-s-newspaper",
+    "title": "The Architect’s Newspaper",
+    "url": "https://www.archpaper.com/feed",
+    "siteUrl": "https://www.archpaper.com/",
+    "description": "The most authoritative voice on architecture and design in the United States.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-the-boston-globe",
+    "title": "The Boston Globe",
+    "url": "https://www.bostonglobe.com/arc/outboundfeeds/rss/section/photo/bigpicture/",
+    "siteUrl": "https://www.bostonglobe.com",
+    "description": "The Boston Globe News Feed",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-tvline-all-tv-no-interference-tv-new",
+    "title": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
+    "url": "https://www.tvline.com/feed/",
+    "siteUrl": "https://www.tvline.com/",
+    "description": "Stay up to date with the latest TV news, previews, spoilers, casting updates, interviews, and more from TVLine. Your go-to source for all things TV.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-variety",
+    "title": "Variety",
+    "url": "https://variety.com/feed/",
+    "siteUrl": "https://variety.com",
+    "description": "Entertainment news, film reviews, awards, film festivals, box office, entertainment industry conferences",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-wokeread",
+    "title": "Wokeread",
+    "url": "https://wokeread.home.blog/feed/",
+    "siteUrl": "https://wokeread.home.blog",
+    "description": "Books any time any day.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "culture"
+    ]
+  },
+  {
+    "id": "en-all-news",
+    "title": "All News",
+    "url": "https://www.investing.com/rss/news.rss",
+    "siteUrl": "https://www.investing.com",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-bitcoin-audible",
+    "title": "Bitcoin Audible",
+    "url": "https://bitcoinaudible.com/feed/",
+    "siteUrl": "https://bitcoinaudible.com",
+    "description": "The Best in Bitcoin, Ai, & Development - Made Audible",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-bitcoin-news",
+    "title": "Bitcoin News",
+    "url": "https://news.bitcoin.com/feed/",
+    "siteUrl": "https://news.bitcoin.com/",
+    "description": "Daily Bitcoin News",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-breaking-news-on-seeking-alpha",
+    "title": "Breaking News on Seeking Alpha",
+    "url": "https://seekingalpha.com/market_currents.xml",
+    "siteUrl": "https://seekingalpha.com/news/all",
+    "description": "© seekingalpha.com. Use of this feed is limited to personal, non-commercial use and is governed by Seeking Alpha's Terms of Use (https://about.seekingalpha.com/terms)....",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-buyucoin-talks-medium",
+    "title": "BuyUcoin Talks - Medium",
+    "url": "https://medium.com/feed/buyucoin-talks",
+    "siteUrl": "https://medium.com/buyucoin-talks?source=rss----46e0c1f8bac4---4",
+    "description": "BuyUcoin (https://www.buyucoin.com/) provides a simple and secure online platform for trading cryptocurrencies and blockchain-based digital assets. Users can profitably...",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cointelegraph-com-news",
+    "title": "Cointelegraph.com News",
+    "url": "https://cointelegraph.com/rss",
+    "siteUrl": "https://cointelegraph.com",
+    "description": "Cointelegraph covers fintech, blockchain and Bitcoin bringing you the latest crypto news and analyses on the future of money.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cryptocurrency-finance-magnates-fina",
+    "title": "CryptoCurrency – Finance Magnates | Financial and business news",
+    "url": "https://www.financemagnates.com/cryptocurrency/feed/",
+    "siteUrl": "https://www.financemagnates.com/",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cryptopotato",
+    "title": "CryptoPotato",
+    "url": "https://cryptopotato.com/feed/",
+    "siteUrl": "https://cryptopotato.com/",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-dailycoin",
+    "title": "DailyCoin",
+    "url": "https://dailycoin.com/feed/",
+    "siteUrl": "https://dailycoin.com/",
+    "description": "Cryptocurrency News",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-economic-times",
+    "title": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
+    "siteUrl": "https://economictimes.indiatimes.com",
+    "description": "The Economic Times: Latest business, finance, markets, stocks, company news from India.",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-feld-thoughts",
+    "title": "Feld Thoughts",
+    "url": "https://feld.com/index.xml",
+    "siteUrl": "https://feld.com/",
+    "description": "Recent content on Feld Thoughts",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-financial-samurai",
+    "title": "Financial Samurai",
+    "url": "https://www.financialsamurai.com/feed/",
+    "siteUrl": "https://www.financialsamurai.com/",
+    "description": "Slicing Through Money's Mysteries",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-forbes-business",
+    "title": "Forbes - Business",
+    "url": "https://www.forbes.com/business/feed/",
+    "siteUrl": "https://www.forbes.com/business/",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-fortune-fortune",
+    "title": "Fortune | FORTUNE",
+    "url": "https://fortune.com/feed/fortune-feeds/?id=3230629",
+    "siteUrl": "https://fortune.com",
+    "description": "Fortune 500 Daily & Breaking Business News",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-inc-com",
+    "title": "Inc.com",
+    "url": "https://www.inc.com/rss/",
+    "siteUrl": "https://inc.com",
+    "description": "Inc.com, the daily resource for entrepreneurs.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-incrypted",
+    "title": "INCRYPTED",
+    "url": "https://incrypted.com/feed/",
+    "siteUrl": "https://incrypted.com/",
+    "description": "Все о Блокчейн и Криптовалютах",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-kraken-blog",
+    "title": "Kraken Blog",
+    "url": "https://blog.kraken.com/feed",
+    "siteUrl": "https://blog.kraken.com/",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-money-crashers",
+    "title": "Money Crashers",
+    "url": "https://www.moneycrashers.com/feed/",
+    "siteUrl": "https://www.moneycrashers.com",
+    "description": "Make & Save More Money, One Tip at a Time",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-money-under-30",
+    "title": "Money Under 30",
+    "url": "https://www.moneyunder30.com/feed/",
+    "siteUrl": "https://www.moneyunder30.com/",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-nerd-s-eye-view-kitces-com",
+    "title": "Nerd's Eye View | Kitces.com",
+    "url": "http://feeds.feedblitz.com/kitcesnerdseyeview&x=1",
+    "siteUrl": "https://www.kitces.com",
+    "description": "Commentary from Michael Kitces on Financial Planning News & Strategies",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-nerdwallet",
+    "title": "NerdWallet",
+    "url": "https://www.nerdwallet.com/blog/feed/",
+    "siteUrl": "https://www.nerdwallet.com/blog",
+    "description": "NerdWallet is a free tool to find you the best credit cards, cd rates, savings, checking accounts, scholarships, healthcare and airlines. Start here to maximize your...",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-oblivious-investor",
+    "title": "Oblivious Investor",
+    "url": "https://obliviousinvestor.com/feed/",
+    "siteUrl": "https://obliviousinvestor.com",
+    "description": "Low-Maintenance Investing with Index Funds and ETFs",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-paul-graham-essays",
+    "title": "Paul Graham: Essays",
+    "url": "http://www.aaronsw.com/2002/feeds/pgessays.rss",
+    "siteUrl": "http://www.paulgraham.com/",
+    "description": "Scraped feed provided by aaronsw.com",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-product-hunt-the-best-new-products-e",
+    "title": "Product Hunt — The best new products, every day",
+    "url": "https://www.producthunt.com/feed",
+    "siteUrl": "https://www.producthunt.com",
+    "description": "Business, markets, finance, and economic news.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-savingadvice-com-blog",
+    "title": "SavingAdvice.com Blog",
+    "url": "https://www.savingadvice.com/feed/",
+    "siteUrl": "https://www.savingadvice.com/",
+    "description": "SavingAdvice.com is a trusted personal finance news and community with expert stories on saving money, budgeting, debt reduction, and investing — plus active forums and...",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-the-bad-crypto-podcast",
+    "title": "The Bad Crypto Podcast",
+    "url": "https://badcryptopodcast.com/feed/",
+    "siteUrl": "https://badcryptopodcast.com/",
+    "description": "The World's Top Bitcoin Podcast covering Blockchain, Cryptocurrency, Ethereum, ICOs, Altcoins, Fintech and Digital Money. Hosted by Internet pioneer Joel Comm and Marketing...",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-the-intercom-blog",
+    "title": "The Intercom Blog",
+    "url": "https://www.intercom.com/blog/feed",
+    "siteUrl": "https://www.intercom.com/blog",
+    "description": "Articles and Podcasts on Customer Service, AI and Automation, Product, and more.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-the-market-s-compass-technical-view",
+    "title": "The Market's Compass Technical View",
+    "url": "https://themarketscompass.substack.com/feed",
+    "siteUrl": "https://themarketscompass.substack.com",
+    "description": "Using Technical Analysis to Navigate the Waters of the Global Financial Markets",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "economy",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-wise-bread",
+    "title": "Wise Bread",
+    "url": "http://feeds.killeraces.com/wisebread",
+    "siteUrl": "https://www.wisebread.com/secretfbfeed4",
+    "description": "Living large on a small budget",
+    "categories": [
+      "ECONOMY"
+    ],
+    "tags": [
+      "economy"
+    ]
+  },
+  {
+    "id": "en-eurogamer-net-latest-articles-feed",
+    "title": "Eurogamer.net Latest Articles Feed",
+    "url": "https://www.eurogamer.net/feed",
+    "siteUrl": "https://www.eurogamer.net/feed",
+    "description": "This is a feed of the latest articles from Eurogamer.net.",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-ign-articles",
+    "title": "IGN Articles",
+    "url": "https://www.ign.com/rss/articles/feed",
+    "siteUrl": "https://www.ign.com/articles",
+    "description": "This feed contains the latest 20 articles from IGN",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-indie-games-plus",
+    "title": "Indie Games Plus",
+    "url": "https://indiegamesplus.com/feed/",
+    "siteUrl": "https://indiegamesplus.com/",
+    "description": "Creative, Personal, Passionate Digital Experiences",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-kotaku",
+    "title": "Kotaku",
+    "url": "https://kotaku.com/feed",
+    "siteUrl": "https://kotaku.com/",
+    "description": "Gaming Reviews, News, Tips and More.",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-makeup-and-beauty-blog-makeup-review",
+    "title": "Makeup and Beauty Blog | Makeup Reviews, Swatches and How-To Makeup",
+    "url": "https://makeupandbeautyblog.com/feed/",
+    "siteUrl": "https://makeupandbeautyblog.com/",
+    "description": "A beauty blog blooming with fresh makeup reviews, swatches and beauty tips from your friendly neighborhood beauty addict",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-pc-gamer",
+    "title": "PC Gamer",
+    "url": "https://www.pcgamer.com/rss/",
+    "siteUrl": "https://www.pcgamer.com",
+    "description": "PC gaming news, reviews, hardware guides, and features.",
+    "categories": [
+      "GAMING",
+      "TECH"
+    ],
+    "tags": [
+      "gaming",
+      "pc",
+      "reviews"
+    ]
+  },
+  {
+    "id": "en-polygon-com",
+    "title": "Polygon.com",
+    "url": "https://www.polygon.com/feed/",
+    "siteUrl": "https://www.polygon.com",
+    "description": "Your source for the latest in video games, sci-fi, fantasy, tabletop games, anime, horror, books, and comics.",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-steam-rss-news-feed",
+    "title": "Steam RSS News Feed",
+    "url": "https://store.steampowered.com/feeds/news.xml",
+    "siteUrl": "https://store.steampowered.com",
+    "description": "Video game news, reviews, and industry coverage.",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "en-bbc-news-world",
+    "title": "BBC News - World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "siteUrl": "https://www.bbc.com/news/world",
+    "description": "International breaking news, analysis, and global reporting.",
+    "categories": [
+      "NEWS"
+    ],
+    "tags": [
+      "news",
+      "world",
+      "bbc"
+    ]
+  },
+  {
+    "id": "en-cnn-com-rss-channel-world",
+    "title": "CNN.com - RSS Channel - World",
+    "url": "http://rss.cnn.com/rss/edition_world.rss",
+    "siteUrl": "https://www.cnn.com/world/index.html",
+    "description": "CNN.com delivers up-to-the-minute news and information on the latest top stories, weather, entertainment, politics and more.",
+    "categories": [
+      "NEWS"
+    ],
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "id": "en-international-top-news-and-analysis",
+    "title": "International: Top News And Analysis",
+    "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+    "siteUrl": "https://www.cnbc.com/world-top-news/",
+    "description": "CNBC International is the world leader for news on business, technology, China, trade, oil prices, the Middle East and markets.",
+    "categories": [
+      "NEWS"
+    ],
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "id": "en-world-news-the-guardian",
+    "title": "World news | The Guardian",
+    "url": "https://www.theguardian.com/world/rss",
+    "siteUrl": "https://www.theguardian.com/world",
+    "description": "Latest World news news, comment and analysis from the Guardian, the world's leading liberal voice",
+    "categories": [
+      "NEWS"
+    ],
+    "tags": [
+      "news"
+    ]
+  },
+  {
+    "id": "en-blog-posts-mark-avery",
+    "title": "BLOG POSTS – Mark Avery",
+    "url": "https://markavery.info/blog/feed/",
+    "siteUrl": "https://markavery.info",
+    "description": "Standing up for Nature",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-flowingdata",
+    "title": "FlowingData",
+    "url": "https://flowingdata.com/feed",
+    "siteUrl": "https://flowingdata.com",
+    "description": "Strength in Numbers",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-good-good-good",
+    "title": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/rss.xml",
+    "siteUrl": "https://www.goodgoodgood.co",
+    "description": "At Good Good Good we help you feel more hopeful and do more good.",
+    "categories": [
+      "SCIENCE",
+      "NEWS"
+    ],
+    "tags": [
+      "science",
+      "news"
+    ]
+  },
+  {
+    "id": "en-nasa",
+    "title": "NASA",
+    "url": "https://www.nasa.gov/feed/",
+    "siteUrl": "https://www.nasa.gov",
+    "description": "Space missions, astronomy discoveries, and Earth science updates.",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science",
+      "space",
+      "nasa"
+    ]
+  },
+  {
+    "id": "en-nature",
+    "title": "Nature",
+    "url": "https://www.nature.com/nature.rss",
+    "siteUrl": "https://nature.com",
+    "description": "Science discoveries, space, and research updates.",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-new-scientist-space",
+    "title": "New Scientist - Space",
+    "url": "https://www.newscientist.com/subject/space/feed/",
+    "siteUrl": "https://www.newscientist.com/subject/space/",
+    "description": "Science news and science articles from New Scientist",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-npr-topics-environment",
+    "title": "NPR Topics: Environment",
+    "url": "https://feeds.npr.org/1025/rss.xml",
+    "siteUrl": "https://www.npr.org/templates/story/story.php?storyId=1025",
+    "description": "Follow NPR for news on environmental policy, green energy technology, wildlife conservation, public lands and regulatory protections across the U.S.",
+    "categories": [
+      "SCIENCE",
+      "NEWS"
+    ],
+    "tags": [
+      "science",
+      "news"
+    ]
+  },
+  {
+    "id": "en-nyt-climate-and-environment",
+    "title": "NYT > Climate and Environment",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
+    "siteUrl": "https://www.nytimes.com/section/climate",
+    "description": "Science discoveries, space, and research updates.",
+    "categories": [
+      "SCIENCE",
+      "NEWS"
+    ],
+    "tags": [
+      "science",
+      "news"
+    ]
+  },
+  {
+    "id": "en-phys-org-latest-science-and-technolo",
+    "title": "Phys.org - latest science and technology news stories",
+    "url": "https://phys.org/rss-feed/",
+    "siteUrl": "https://phys.org/",
+    "description": "Phys.org internet news portal provides the latest news on science including: Physics, Nanotechnology, Life Sciences, Space Science, Earth Science, Environment, Health and...",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-prakati-india",
+    "title": "Prakati India",
+    "url": "https://prakati.in/feed/",
+    "siteUrl": "https://prakati.in/",
+    "description": "Eco Friendly Natural Organic Sustainable Living",
+    "categories": [
+      "SCIENCE",
+      "NEWS"
+    ],
+    "tags": [
+      "science",
+      "news"
+    ]
+  },
+  {
+    "id": "en-reflections-of-the-natural-world",
+    "title": "Reflections of the Natural World",
+    "url": "https://reflectionsofthenaturalworld.com/feed/",
+    "siteUrl": "https://reflectionsofthenaturalworld.com",
+    "description": "Travel with me as I explore the wild things and wild places of our planet. - Jim Gain",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-science-latest",
+    "title": "Science Latest",
+    "url": "https://www.wired.com/feed/category/science/latest/rss",
+    "siteUrl": "https://www.wired.com",
+    "description": "Channel Description",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-sciencedaily",
+    "title": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/rss/top/science.xml",
+    "siteUrl": "https://www.sciencedaily.com",
+    "description": "Daily research highlights across physics, biology, and medicine.",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science",
+      "research",
+      "physics"
+    ]
+  },
+  {
+    "id": "en-scientific-american-content-global",
+    "title": "Scientific American Content: Global",
+    "url": "http://rss.sciam.com/ScientificAmerican-Global",
+    "siteUrl": "https://www.scientificamerican.com",
+    "description": "Scientific American is the essential guide to the most awe-inspiring advances in science and technology, explaining how they change our understanding of the world and...",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-stories-archives-nature-canada",
+    "title": "Stories Archives - Nature Canada",
+    "url": "https://naturecanada.ca/category/news/blog/feed/",
+    "siteUrl": "https://naturecanada.ca/category/news/blog/",
+    "description": "Your voice for nature!",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-this-week-in-science-the-kickass-sci",
+    "title": "This Week in Science – The Kickass Science Podcast",
+    "url": "https://www.twis.org/feed/",
+    "siteUrl": "https://www.twis.org/",
+    "description": "The kickass science and technology radio show that delivers an irreverent look at the week in science and technology.",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "en-9to5mac",
+    "title": "9to5Mac",
+    "url": "https://9to5mac.com/feed/",
+    "siteUrl": "https://9to5mac.com/",
+    "description": "Apple News & Mac Rumors Breaking All Day",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-android",
+    "title": "Android",
+    "url": "https://blog.google/products-and-platforms/platforms/android/rss/",
+    "siteUrl": "https://blog.google/products-and-platforms/platforms/android/",
+    "description": "Technology, software, hardware, and digital culture coverage.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-android-authority",
+    "title": "Android Authority",
+    "url": "https://www.androidauthority.com/feed/",
+    "siteUrl": "https://www.androidauthority.com/",
+    "description": "Android News, Reviews, How To",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-appleinsider-news",
+    "title": "AppleInsider News",
+    "url": "https://appleinsider.com/rss/news/",
+    "siteUrl": "https://appleinsider.com/rss/news",
+    "description": "AppleInsider News Feed",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-ars-technica",
+    "title": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "siteUrl": "https://arstechnica.com",
+    "description": "In-depth technology, software, science, and policy journalism.",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science",
+      "software"
+    ]
+  },
+  {
+    "id": "en-augmented-code",
+    "title": "Augmented Code",
+    "url": "https://augmentedcode.io/feed/",
+    "siteUrl": "https://augmentedcode.io",
+    "description": "Performant, sleek and elegant.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-benoit-pasquier",
+    "title": "Benoit Pasquier",
+    "url": "https://benoitpasquier.com/index.xml",
+    "siteUrl": "https://benoitpasquier.com/",
+    "description": "Recent content on Benoit Pasquier",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-bruno-rocha",
+    "title": "Bruno Rocha",
+    "url": "https://swiftrocks.com/rss.xml",
+    "siteUrl": "https://swiftrocks.com",
+    "description": "SwiftRocks is Bruno Rocha's blog about Swift / iOS and the software engineering industry.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-chris-keenan-codes",
+    "title": "Chris Keenan Codes",
+    "url": "https://chrynan.codes/rss/",
+    "siteUrl": "https://chrynan.codes/",
+    "description": "Software Development Blog",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cnet",
+    "title": "CNET",
+    "url": "https://www.cnet.com/rss/news/",
+    "siteUrl": "https://www.cnet.com",
+    "description": "Product reviews, advice, how-tos and the latest news",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-coding-horror",
+    "title": "Coding Horror",
+    "url": "https://blog.codinghorror.com/rss/",
+    "siteUrl": "https://blog.codinghorror.com/",
+    "description": "programming and human factors",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-css-tricks",
+    "title": "CSS-Tricks",
+    "url": "https://css-tricks.com/feed/",
+    "siteUrl": "https://css-tricks.com",
+    "description": "A learning community for front-end designers and developers",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cult-of-android",
+    "title": "Cult of Android",
+    "url": "https://www.cultofandroid.com/feed/",
+    "siteUrl": "https://www.cultofandroid.com/",
+    "description": "Breaking news for Android fans",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cult-of-mac",
+    "title": "Cult of Mac",
+    "url": "https://www.cultofmac.com/feed",
+    "siteUrl": "https://www.cultofmac.com/",
+    "description": "Your source for the latest Apple news, rumors, analysis, reviews, how-tos and deals.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cyanogen-mods",
+    "title": "Cyanogen Mods",
+    "url": "https://cyanogenmods.org/feed/",
+    "siteUrl": "https://cyanogenmods.org",
+    "description": "GCam APK | LineageOS | AI Mods",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-cybersecurity-techcrunch",
+    "title": "cybersecurity | TechCrunch",
+    "url": "https://techcrunch.com/tag/cybersecurity/feed/",
+    "siteUrl": "https://techcrunch.com/tag/cybersecurity/",
+    "description": "Startup and Technology News",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-dan-lew-codes",
+    "title": "Dan Lew Codes",
+    "url": "https://blog.danlew.net/rss/",
+    "siteUrl": "https://blog.danlew.net/",
+    "description": "Thoughts on life, the universe and the mystery of it all; but actually mostly just code.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-daring-fireball",
+    "title": "Daring Fireball",
+    "url": "https://daringfireball.net/feeds/main",
+    "siteUrl": "https://daringfireball.net/",
+    "description": "Technology, software, hardware, and digital culture coverage.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-darknet-hacking-tools-hacker-news-cy",
+    "title": "Darknet – Hacking Tools, Hacker News & Cyber Security",
+    "url": "https://www.darknet.org.uk/feed/",
+    "siteUrl": "https://www.darknet.org.uk",
+    "description": "Darknet.org.uk is a cybersecurity site online since 2000. It covers security tools, technical research and hacking news, alongside an archive of earlier posts.",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-david-walsh-blog",
+    "title": "David Walsh Blog",
+    "url": "https://davidwalsh.name/feed",
+    "siteUrl": "https://davidwalsh.name",
+    "description": "A blog featuring tutorials about JavaScript, HTML5, AJAX, PHP, CSS, WordPress, and everything else development.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-gizmodo",
+    "title": "Gizmodo",
+    "url": "https://gizmodo.com/feed",
+    "siteUrl": "https://gizmodo.com/",
+    "description": "The Future Is Here",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-hacker-news",
+    "title": "Hacker News",
+    "url": "https://hnrss.org/frontpage",
+    "siteUrl": "https://news.ycombinator.com",
+    "description": "Top developer, startup, and computer science links from Hacker News.",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "programming",
+      "startups",
+      "tech"
+    ]
+  },
+  {
+    "id": "en-hacker-news-2",
+    "title": "Hacker News",
+    "url": "https://news.ycombinator.com/rss",
+    "siteUrl": "https://news.ycombinator.com/",
+    "description": "Links for the intellectually curious, ranked by readers.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-handstand-sam",
+    "title": "Handstand Sam",
+    "url": "https://handstandsam.com/feed/",
+    "siteUrl": "https://handstandsam.com",
+    "description": "Sam Edwards - Handstands, Travel, Android & Web",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-inessential-com",
+    "title": "inessential.com",
+    "url": "https://inessential.com/xml/rss.xml",
+    "siteUrl": "https://inessential.com/",
+    "description": "Brent Simmons's weblog.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-infoq",
+    "title": "InfoQ",
+    "url": "https://feed.infoq.com",
+    "siteUrl": "https://www.infoq.com",
+    "description": "Technology, software, hardware, and digital culture coverage.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-krebs-on-security",
+    "title": "Krebs on Security",
+    "url": "https://krebsonsecurity.com/feed/",
+    "siteUrl": "https://krebsonsecurity.com",
+    "description": "In-depth security news and investigation",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-latest-news",
+    "title": "Latest news",
+    "url": "https://www.zdnet.com/rss/news/",
+    "siteUrl": "https://www.zdnet.com",
+    "description": "News and Advice on the World's Latest Innovations",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-macstories",
+    "title": "MacStories",
+    "url": "https://www.macstories.net/feed/",
+    "siteUrl": "https://www.macstories.net/",
+    "description": "Apple news, app reviews, and stories by Federico Viticci and John Voorhees.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-marco-org",
+    "title": "Marco.org",
+    "url": "https://marco.org/rss",
+    "siteUrl": "https://marco.org/",
+    "description": "I’m Marco Arment, creator of Overcast, technology podcaster and writer, and coffee enthusiast.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-martin-fowler",
+    "title": "Martin Fowler",
+    "url": "https://martinfowler.com/feed.atom",
+    "siteUrl": "https://martinfowler.com",
+    "description": "Master feed of news and updates from martinfowler.com",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-mobile-a11y",
+    "title": "Mobile A11y",
+    "url": "https://mobilea11y.com/index.xml",
+    "siteUrl": "https://mobilea11y.com/",
+    "description": "Recent content on Mobile A11y",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-nn-g-latest-articles-and-announcemen",
+    "title": "NN/g latest articles and announcements",
+    "url": "https://www.nngroup.com/feed/rss/",
+    "siteUrl": "https://www.nngroup.com/feed/rss/",
+    "description": "The latest articles and announcements from Nielsen Norman Group",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "en-okkotlin",
+    "title": "OkKotlin",
+    "url": "https://okkotlin.com/rss.xml",
+    "siteUrl": "https://okkotlin.com",
+    "description": "A premier blog on Kotlin.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-public-object",
+    "title": "Public Object",
+    "url": "https://publicobject.com/rss/",
+    "siteUrl": "https://publicobject.com/",
+    "description": "Jesse Wilson on programming.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-readwrite",
+    "title": "ReadWrite",
+    "url": "https://readwrite.com/feed/",
+    "siteUrl": "https://readwrite.com/",
+    "description": "Crypto, Gaming & Emerging Tech News",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-saket-narayan",
+    "title": "Saket Narayan",
+    "url": "https://saket.me/feed/",
+    "siteUrl": "https://saket.me/",
+    "description": "A wild developer appears. He works at Square . Find him on Twitter and Bluesky .",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-scripting-news",
+    "title": "Scripting News",
+    "url": "http://scripting.com/rss.xml",
+    "siteUrl": "http://scripting.com/",
+    "description": "Dave Winer, OG blogger, podcaster, developed first apps in many categories. Old enough to know better. It's even worse than it appears.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-security-affairs",
+    "title": "Security Affairs",
+    "url": "https://securityaffairs.com/feed",
+    "siteUrl": "https://securityaffairs.com/",
+    "description": "Read, think, share … Security is everyone's responsibility",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-the-github-blog",
+    "title": "The GitHub Blog",
+    "url": "https://blog.github.com/feed/",
+    "siteUrl": "https://blog.github.com/",
+    "description": "Updates, ideas, and inspiration from GitHub to help developers build and design software.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-the-hacker-news",
+    "title": "The Hacker News",
+    "url": "https://feeds.feedburner.com/TheHackersNews",
+    "siteUrl": "https://thehackernews.com",
+    "description": "Most trusted, widely-read independent cybersecurity news source for everyone; supported by hackers and IT professionals — Send TIPs to admin@thehackernews.com",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-the-jetbrains-blog",
+    "title": "The JetBrains Blog",
+    "url": "https://blog.jetbrains.com/feed/",
+    "siteUrl": "https://blog.jetbrains.com",
+    "description": "Developer Tools for Professionals and Teams",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-the-next-web",
+    "title": "The Next Web",
+    "url": "https://thenextweb.com/feed",
+    "siteUrl": "https://thenextweb.com",
+    "description": "Original and proudly opinionated perspectives for Generation T",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-the-verge",
+    "title": "The Verge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "siteUrl": "https://www.theverge.com",
+    "description": "Consumer technology, gadgets, AI, and digital culture.",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "ai",
+      "gadgets"
+    ]
+  },
+  {
+    "id": "en-threatpost",
+    "title": "Threatpost",
+    "url": "https://threatpost.com/feed/",
+    "siteUrl": "https://threatpost.com",
+    "description": "The First Stop For Security News",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "en-usability-geek",
+    "title": "Usability Geek",
+    "url": "https://usabilitygeek.com/feed/",
+    "siteUrl": "https://usabilitygeek.com",
+    "description": "Usability & User Experience (UX) Blog",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "en-ux-collective-medium",
+    "title": "UX Collective - Medium",
+    "url": "https://uxdesign.cc/feed",
+    "siteUrl": "https://uxdesign.cc?source=rss----138adf9c44c---4",
+    "description": "We believe designers are thinkers as much as they are makers. https://linktr.ee/uxc - Medium",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "en-ux-movement",
+    "title": "UX Movement",
+    "url": "https://uxmovement.com/feed/",
+    "siteUrl": "https://uxmovement.com",
+    "description": "Technology, software, hardware, and digital culture coverage.",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "en-zac-sweers",
+    "title": "Zac Sweers",
+    "url": "https://www.zacsweers.dev/rss/",
+    "siteUrl": "https://www.zacsweers.dev/",
+    "description": "Musings on Kotlin, mobile, open source, and building good things.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-zarah-dominguez",
+    "title": "Zarah Dominguez",
+    "url": "https://zarah.dev/feed.xml",
+    "siteUrl": "https://zarah.dev/",
+    "description": "An Android Love Affair",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "id": "en-zsmb-co",
+    "title": "zsmb.co",
+    "url": "https://zsmb.co/index.xml",
+    "siteUrl": "https://zsmb.co/",
+    "description": "Recent content on zsmb.co",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "tech"
+    ]
+  }
+]

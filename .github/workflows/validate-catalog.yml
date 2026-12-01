@@ -1,0 +1,46 @@
+name: Validate Catalog
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate JSON schema and duplicates
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+
+          valid_cats = {"NEWS", "TECH", "SCIENCE", "ECONOMY", "CULTURE", "GAMING"}
+          manifest = json.loads(Path("catalog/manifest.json").read_text(encoding="utf-8"))
+          assert manifest.get("version") == 1
+          langs = manifest.get("languages", [])
+          assert len(langs) >= 1
+
+          seen_urls = set()
+          for lang in langs:
+              path = Path("catalog") / lang["file"]
+              assert path.exists(), f"Missing {path}"
+              items = json.loads(path.read_text(encoding="utf-8"))
+              assert isinstance(items, list) and len(items) > 0
+              seen_ids = set()
+              for item in items:
+                  for key in ("id", "title", "url", "categories"):
+                      assert item.get(key), f"Missing {key} in {item}"
+                  assert item["id"] not in seen_ids, f"Duplicate id: {item['id']}"
+                  seen_ids.add(item["id"])
+                  norm_url = item["url"].strip().lower().rstrip("/")
+                  assert norm_url not in seen_urls, f"Duplicate url: {item['url']}"
+                  seen_urls.add(norm_url)
+                  assert all(c in valid_cats for c in item["categories"]), f"Invalid category in {item}"
+              print(f"Validated {path}: {len(items)} feeds")
+          EOF

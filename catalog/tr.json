@@ -1,0 +1,1876 @@
+[
+  {
+    "id": "tr-anadolu-ajans-k-lt-r",
+    "title": "Anadolu Ajansı - Kültür",
+    "url": "https://www.aa.com.tr/tr/rss/default?cat=kultur",
+    "siteUrl": "https://www.aa.com.tr/",
+    "description": "Kültür, sanat ve edebiyat dünyasından gelişmeler.",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-ba-ms-z-sinema",
+    "title": "Bağımsız Sinema",
+    "url": "https://www.bagimsizsinema.com/feed",
+    "siteUrl": "https://www.bagimsizsinema.com",
+    "description": "Türkiye'den ve dünyadan bağımsız film ve festival haberleri ile film eleştirileri, film listeleri ve özel dosyaların yer aldığı bağımsız sinema platformu.",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-bir-k-lt-r-sanat-portal-m-rekkep-hab",
+    "title": "Bir Kültür Sanat Portalı Mürekkep Haber",
+    "url": "https://www.murekkephaber.com/rss",
+    "siteUrl": "https://www.murekkephaber.com",
+    "description": "Mürekkep Haber, kültür ve sanat haberleri yapan güncel haber portalıdır.",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-derin-tarih",
+    "title": "Derin Tarih",
+    "url": "https://www.derintarih.com/feed/",
+    "siteUrl": "https://www.derintarih.com",
+    "description": "Derin Tarih Dergisi resmî hesabıdır. Tarih okuyan şaşırmaz. https://t.co/RRHfCNQkuh",
+    "categories": [
+      "CULTURE",
+      "SCIENCE"
+    ],
+    "tags": [
+      "culture",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-diyanet-haber",
+    "title": "Diyanet Haber",
+    "url": "https://www.diyanethaber.com.tr/rss",
+    "siteUrl": "https://www.diyanethaber.com.tr",
+    "description": "Diyanet Haber / Diyanet Sınav / Diyanet Duyuru / Diyanet Hutbe / Müftülükler / İslam Dünyası / Kültür Sanat / #Keşfet / www.diyanethaber.com.tr",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-edebiyat-haber",
+    "title": "Edebiyat Haber",
+    "url": "https://www.edebiyathaber.net/feed/",
+    "siteUrl": "https://www.edebiyathaber.net",
+    "description": "Türkiye'nin Edebiyat Platformu",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-elips-haber",
+    "title": "Elips Haber",
+    "url": "https://www.elipshaber.com/rss",
+    "siteUrl": "https://www.elipshaber.com",
+    "description": "Elips Haber ile Türkiye'den ve dünyadan siyasetten magazine, spordan sanata kadar her konuda son dakika haberlerini ve güncel köşe yazılarını takip edin.",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-fayn",
+    "title": "Fayn",
+    "url": "https://www.fayn.press/rss/",
+    "siteUrl": "https://www.fayn.press/",
+    "description": "Fayn'ın yazıişlerinden toplum, siyaset, kültür ve yaşama dair özgün haber dosyaları, yazılar, söyleşiler, bültenler ve videolar",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-frpnet",
+    "title": "FRPNET",
+    "url": "https://frpnet.net/feed",
+    "siteUrl": "https://frpnet.net/",
+    "description": "Fantastik kurgu, bilimkurgu, masaüstü ve dijital oyunlar.",
+    "categories": [
+      "CULTURE",
+      "GAMING"
+    ],
+    "tags": [
+      "culture",
+      "gaming"
+    ]
+  },
+  {
+    "id": "tr-kay-p-r-ht-m",
+    "title": "Kayıp Rıhtım",
+    "url": "https://kayiprihtim.com/feed/",
+    "siteUrl": "https://kayiprihtim.com",
+    "description": "Edebiyat, sinema, dizi, bilimkurgu ve fantastik kültür haberleri.",
+    "categories": [
+      "CULTURE"
+    ],
+    "tags": [
+      "kültür",
+      "edebiyat",
+      "sinema"
+    ]
+  },
+  {
+    "id": "tr-kitaphaber",
+    "title": "KitapHaber",
+    "url": "https://www.kitaphaber.com.tr/feed",
+    "siteUrl": "https://www.kitaphaber.com.tr/",
+    "description": "KitapHaber RSS Beslemeleri",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-k-lt-r-sanat-haberleri-son-dakika-k-",
+    "title": "Kültür Sanat haberleri - Son dakika kültür sanat haberleri - Sözcü",
+    "url": "https://www.sozcu.com.tr/feeds-rss-category-kultur-sanat",
+    "siteUrl": "https://www.sozcu.com.tr/kultur-sanat",
+    "description": "Kültür Sanat haberleri, Türkiye'de yer alan son dakika kültür sanat haberleri, son dakika özel kültür sanat haber ve gelişmeler Sözcü haber sitesinde yer almaktadır.",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-medya-tilkisi-magazin-ve-dizi-haberl",
+    "title": "Medya Tilkisi - Magazin ve Dizi Haberleri",
+    "url": "https://www.medyatilkisi.com.tr/rss",
+    "siteUrl": "https://www.medyatilkisi.com.tr",
+    "description": "Son dakika magazin haberleri, güncel magazin gündemi ve özel röportajlar Medya Tilkisi'nde. Dizilerden son haberler, ünlülerin hayatları için medyatilkisi.com.tr'yi takip...",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-sinema-vesaire",
+    "title": "Sinema Vesaire",
+    "url": "http://sinemavesaire.blogspot.com/feeds/posts/default",
+    "siteUrl": "http://sinemavesaire.blogspot.com/",
+    "description": "Sinema, hayatın yağmuru bardaktan boşanırcasına yağarken altında ıslanmadan barınabileceğiniz en iyi sığınaktır.",
+    "categories": [
+      "CULTURE",
+      "ECONOMY"
+    ],
+    "tags": [
+      "culture",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-tarih-ve-medeniyet",
+    "title": "Tarih ve Medeniyet",
+    "url": "http://tarihvemedeniyet.org/feed/",
+    "siteUrl": "https://tarihvemedeniyet.org",
+    "description": "Kültür, sanat, edebiyat, sinema ve yaşam içerikleri.",
+    "categories": [
+      "CULTURE",
+      "SCIENCE"
+    ],
+    "tags": [
+      "culture",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-tarih-yaz-lar-sinan-uluk",
+    "title": "tarih yazıları - sinan çuluk",
+    "url": "http://sinanculuk.blogspot.com/feeds/posts/default",
+    "siteUrl": "http://sinanculuk.blogspot.com/",
+    "description": "Osmanlı Tarihi, Osmanlı Arşivi, Diplomatik ve Paleografya, Epigrafi konularında muhtelif yazılarım.",
+    "categories": [
+      "CULTURE",
+      "SCIENCE"
+    ],
+    "tags": [
+      "culture",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-tarihte-bug-n-bir-ey-oldu",
+    "title": "Tarihte Bugün Bir Şey Oldu",
+    "url": "http://tarihtebugunbirseyoldu.blogspot.com/feeds/posts/default",
+    "siteUrl": "http://tarihtebugunbirseyoldu.blogspot.com/",
+    "description": "Tarihte Bugün Bir Şey Oldu ama ne? Tarihçilerin, tarih kitaplarının gözden kaçırdığı sizi şok edecek şeyler bu blogda!",
+    "categories": [
+      "CULTURE",
+      "SCIENCE"
+    ],
+    "tags": [
+      "culture",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-trt-haber-k-lt-r-sanat",
+    "title": "TRT Haber - Kültür Sanat",
+    "url": "https://www.trthaber.com/kultur_sanat_articles.rss",
+    "siteUrl": "https://www.trthaber.com/",
+    "description": "Kültür ve sanat haberleri.",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-vizyonda-pop-ler-sinema",
+    "title": "Vizyonda - Popüler Sinema",
+    "url": "https://www.populersinema.com/rss/vizyon.xml",
+    "siteUrl": "https://www.populersinema.com/",
+    "description": "Vizyondakiler, eleştiriler, haberler ve röportajlar",
+    "categories": [
+      "CULTURE",
+      "NEWS"
+    ],
+    "tags": [
+      "culture",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-abc-haber",
+    "title": "ABC Haber",
+    "url": "https://abcgazetesi.com.tr/rss",
+    "siteUrl": "https://abcgazetesi.com.tr/",
+    "description": "Haber ve son dakika haberleri, güncel haberler, magazin, spor ve ekonomideki gelişmeler, yerel ve dünyadan gündem haberleri Türkiye'nin en bağımsız haber sitesi ABC Gazetesi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-anadolu-ajans-ekonomi",
+    "title": "Anadolu Ajansı - Ekonomi",
+    "url": "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+    "siteUrl": "https://www.aa.com.tr/",
+    "description": "Ekonomi, finans ve piyasa ajans haberleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-bloomberg-ht",
+    "title": "Bloomberg HT",
+    "url": "https://www.bloomberght.com/rss",
+    "siteUrl": "https://www.bloomberght.com",
+    "description": "Piyasalar, finans, borsa ve makroekonomi haberleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "ekonomi",
+      "finans",
+      "borsa"
+    ]
+  },
+  {
+    "id": "tr-bloomberg-ht-t-m-haberler",
+    "title": "Bloomberg HT - Tüm Haberler",
+    "url": "https://www.bloomberght.com/rss/tum-haberler.xml",
+    "siteUrl": "https://www.bloomberght.com/haberler",
+    "description": "Bloomberg HT son dakika ekonomi, piyasa ve finans haberleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-borsa-haberleri",
+    "title": "Borsa haberleri",
+    "url": "https://www.sozcu.com.tr/feeds-rss-category-borsa",
+    "siteUrl": "https://www.sozcu.com.tr/borsa",
+    "description": "Ekonomi, finans, piyasalar ve iş dünyası gelişmeleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-cnbce-e",
+    "title": "CNBCE-e",
+    "url": "https://www.cnbce.com/rss",
+    "siteUrl": "https://www.cnbce.com",
+    "description": "CNBC-e RSS - En güncel ekonomi haberleri",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-cnn-t-rk",
+    "title": "CNN TÜRK",
+    "url": "https://www.cnnturk.com/feed/rss/dunya/news",
+    "siteUrl": "https://www.cnnturk.com",
+    "description": "Ekonomi, finans, piyasalar ve iş dünyası gelişmeleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-cnn-t-rk-2",
+    "title": "CNN TÜRK",
+    "url": "https://www.cnnturk.com/feed/rss/ekonomi/news",
+    "siteUrl": "https://www.cnnturk.com",
+    "description": "Ekonomi, finans, piyasalar ve iş dünyası gelişmeleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-cumhuriyet-ekonomi",
+    "title": "Cumhuriyet - Ekonomi",
+    "url": "https://www.cumhuriyet.com.tr/rss/ekonomi",
+    "siteUrl": "https://www.cumhuriyet.com.tr/ekonomi",
+    "description": "Ekonomi haberleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-d-nya-gazetesi",
+    "title": "Dünya Gazetesi",
+    "url": "https://www.dunya.com/rss?dunya",
+    "siteUrl": "https://www.dunya.com",
+    "description": "Dünya Gazetesi rss servisi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-ekonomi-alla-turca-u-ur-g-rses",
+    "title": "Ekonomi Alla Turca / Uğur Gürses",
+    "url": "https://ugurses.net/feed/",
+    "siteUrl": "https://ugurses.net",
+    "description": "Ekonomi dünyası, Türkiye ekonomisi, dünya ekonomisi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-ekonomim",
+    "title": "Ekonomim",
+    "url": "https://www.ekonomim.com/export/rss",
+    "siteUrl": "https://www.ekonomim.com",
+    "description": "Türkiye ve dünya ekonomisinden güncel haberler.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-forinvest-haberler",
+    "title": "ForInvest Haberler",
+    "url": "https://www.foreks.com/rss/",
+    "siteUrl": "https://www.foreks.com",
+    "description": "ForInvest tarafından sunulan Foreks son dakika finans haberleri, borsa, döviz, altın ve kripto para piyasa haberleri",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-haber-sitesi-son-dakika-haberleri",
+    "title": "Haber Sitesi - Son Dakika Haberleri",
+    "url": "https://habersitesi.org/rss.xml",
+    "siteUrl": "https://habersitesi.org",
+    "description": "Türkiye ve dünyadan son dakika haberleri, gündem, ekonomi, spor ve yerel gelişmeler.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-haberturk-com",
+    "title": "HABERTURK.COM",
+    "url": "https://www.haberturk.com/rss/ekonomi.xml",
+    "siteUrl": "https://www.haberturk.com",
+    "description": "HABERTÜRK - Türkiye'nin En Büyük İnternet Gazetesi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-halk-tv",
+    "title": "Halk TV",
+    "url": "https://halktv.com.tr/export/rss",
+    "siteUrl": "https://halktv.com.tr",
+    "description": "Son Dakika Haberleri, Siyaset Gündemi, Sıcak Gelişmeler, Spor Haberleri, Kulis ve Perde Arkası, Ekonomi, Dünya, Magazin, Analiz-Yorum ve Köşe Yazıları halktv.com.tr'de.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-i-stiklal-gazetesi",
+    "title": "İstiklal Gazetesi",
+    "url": "https://www.istiklal.com.tr/service/rss.php",
+    "siteUrl": "https://www.istiklal.com.tr/",
+    "description": "İstanbul son dakika haberleri, güncel İstanbul Haber, trafik durumu, ekonomi ve spor anında İstiklal'de. İstanbul hava durumu, ilçe ilçe İstanbul namaz vakitleri ve...",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-i-in-detay-haber-2",
+    "title": "İşin Detayı Haber",
+    "url": "https://www.isindetayi.com/rss/kultur-sanat",
+    "siteUrl": "https://www.isindetayi.com",
+    "description": "Haberler ve ekonomide son dakika gelişmeleri türkiyenin uluslararası en çok takip edilen flash haber sitesi İşin Detayı Haber",
+    "categories": [
+      "ECONOMY",
+      "CULTURE"
+    ],
+    "tags": [
+      "economy",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-karar",
+    "title": "KARAR",
+    "url": "https://www.karar.com/service/rss.php",
+    "siteUrl": "https://www.karar.com/",
+    "description": "Türkiye ve dünyadan en son haberler, son dakika haber, politika, ekonomi, spor haberleri ve usta yazarları okumak için güvenilir haber kaynağınız karar.com",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-midas",
+    "title": "Midas",
+    "url": "https://www.getmidas.com/feed/",
+    "siteUrl": "https://www.getmidas.com",
+    "description": "Midas - Finans ve Borsa Haberleri",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-mynet-finans-haberleri-borsa",
+    "title": "Mynet Finans Haberleri - Borsa",
+    "url": "https://finans.mynet.com/haber/rss/kategori/borsa/",
+    "siteUrl": "https://finans.mynet.com/haber/kategori/borsa/",
+    "description": "Mynet'te Türkiye'den ve Dünyadan en güncel haberleri bulabilirsiniz.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-ntv-ekonomi",
+    "title": "NTV - Ekonomi",
+    "url": "https://www.ntv.com.tr/ekonomi.rss",
+    "siteUrl": "https://ntv.com.tr",
+    "description": "NTV ekonomi ve piyasalar.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-ntvspor-net",
+    "title": "ntvspor.net",
+    "url": "https://www.ntvspor.net/rss/kategori/dunyadan-futbol",
+    "siteUrl": "https://ntvspor.net",
+    "description": "Ekonomi, finans, piyasalar ve iş dünyası gelişmeleri.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-para-dergi",
+    "title": "Para Dergi",
+    "url": "https://www.paradergi.com.tr/rss/finans.xml",
+    "siteUrl": "https://www.paradergi.com.tr",
+    "description": "Dünyanın en iyi para ve finans dergisi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-para-dergi-2",
+    "title": "Para Dergi",
+    "url": "https://www.paradergi.com.tr/rss/anasayfa.xml",
+    "siteUrl": "https://www.paradergi.com.tr",
+    "description": "Dünyanın en iyi para ve finans dergisi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-sanayi-gazetesi",
+    "title": "Sanayi Gazetesi",
+    "url": "https://sanayigazetesi.com.tr/kategori/savunma-haberleri/feed",
+    "siteUrl": "https://sanayigazetesi.com.tr",
+    "description": "Sanayi Gazetesi, Türkiye sanayisinin haber kaynağı. Sanayi, OSB, ihracat, yatırım ve savunma sanayi haberleri ile sektör gelişmeleri ve son dakika haberler.",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-son-m-h-r-haber",
+    "title": "Son Mühür Haber",
+    "url": "https://www.sonmuhur.com/rss",
+    "siteUrl": "https://www.sonmuhur.com",
+    "description": "İzmir son dakika haberleri, güncel İzmir haber, Siyaset, ekonomi, spor, deprem, belediye ve tüm ilçelerden anlık gelişmeler, hava durumu, altın fiyatları ve namaz...",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-t-rkinform",
+    "title": "Türkinform",
+    "url": "https://turkinform.com.tr/rss",
+    "siteUrl": "https://turkinform.com.tr",
+    "description": "Güncel son dakika haberleri takip etmek için tıklayın. Güncel, son dakika, ekonomi, gündem ve en son haber turkinform.com.tr'de",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-t-rkiye-nin-1-numaral-golf-sitesi",
+    "title": "Türkiye'nin 1 Numaralı Golf Sitesi",
+    "url": "https://www.turkiyedevedunyadagolf.com.tr/feed/",
+    "siteUrl": "https://www.turkiyedevedunyadagolf.com.tr/",
+    "description": "Türkiye'de ve Dünyada Golf - Türkiye'nin Golf Sitesi",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-webrazzi",
+    "title": "Webrazzi",
+    "url": "https://webrazzi.com/feed",
+    "siteUrl": "https://webrazzi.com",
+    "description": "Girişimcilik, yatırım, dijital ekonomi ve teknoloji ekosistemi.",
+    "categories": [
+      "ECONOMY",
+      "TECH"
+    ],
+    "tags": [
+      "ekonomi",
+      "girişim",
+      "teknoloji"
+    ]
+  },
+  {
+    "id": "tr-xfoy-haber-son-haberler",
+    "title": "xfoy Haber - Son Haberler",
+    "url": "https://www.haberport.com/rss",
+    "siteUrl": "https://www.haberport.com",
+    "description": "En güncel borsa, finans ve ekonomi haberleri",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-yeni-a-gazetesi",
+    "title": "Yeniçağ Gazetesi",
+    "url": "https://www.yenicaggazetesi.com/export/rss",
+    "siteUrl": "https://www.yenicaggazetesi.com",
+    "description": "Özel haberler, köşe yazıları son dakika haberleri, güncel gelişmeler, siyaset, kulis ekonomi, spor, gündem haberleri Türkiye'nin haber sitesi yenicaggazetesi.com'da",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-yetkin-report-murat-yetkin",
+    "title": "Yetkin Report – Murat Yetkin",
+    "url": "https://yetkinreport.com/feed/",
+    "siteUrl": "https://yetkinreport.com",
+    "description": "Yetkin Report Siyaset, Ekonomi Haber-Analiz, Yorum - Murat Yetkin",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-do-ruhaber",
+    "title": "| Doğruhaber",
+    "url": "https://dogruhaber.com.tr/rss",
+    "siteUrl": "https://dogruhaber.com.tr",
+    "description": "Türkiye ve İslam dünyasından son dakika haberleri, gazete manşetleri ve doğru analizler Doğruhaber'de. Siyaset, ekonomi ve güncel haberler parmaklarınızın ucunda. Namaz...",
+    "categories": [
+      "ECONOMY",
+      "NEWS"
+    ],
+    "tags": [
+      "economy",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-android-oyun-club",
+    "title": "ANDROID OYUN CLUB",
+    "url": "https://androidoyun.club/feed",
+    "siteUrl": "https://androidoyun.club/",
+    "description": "Android oyun ve uygulamaları ücretsiz olarak indirebileceğiniz paylaşım platformu, android oyun indir, android uygulama indir, android oyun apk",
+    "categories": [
+      "GAMING",
+      "TECH"
+    ],
+    "tags": [
+      "gaming",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-atarita-t-rkiye-nin-oyun-medyas",
+    "title": "Atarita – Türkiye'nin Oyun Medyası",
+    "url": "https://www.atarita.com/feed/",
+    "siteUrl": "https://www.atarita.com",
+    "description": "Oyun haberleri, incelemeleri ve çok daha fazlası!",
+    "categories": [
+      "GAMING",
+      "NEWS"
+    ],
+    "tags": [
+      "gaming",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-campaign-t-rkiye",
+    "title": "Campaign Türkiye",
+    "url": "https://www.campaigntr.com/feed/",
+    "siteUrl": "https://www.campaigntr.com/",
+    "description": "İletişim Dünyasının Haber Fabrikası",
+    "categories": [
+      "GAMING",
+      "NEWS"
+    ],
+    "tags": [
+      "gaming",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-design-euronews-rss",
+    "title": "Design | Euronews RSS",
+    "url": "https://tr.euronews.com/rss?level=theme&name=design",
+    "siteUrl": "https://tr.euronews.com",
+    "description": "Latest news from Euronews",
+    "categories": [
+      "GAMING",
+      "NEWS"
+    ],
+    "tags": [
+      "gaming",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-dijital-oyun-k-lt-r",
+    "title": "Dijital Oyun Kültürü",
+    "url": "https://dijitaloyun.wordpress.com/feed/",
+    "siteUrl": "https://dijitaloyun.wordpress.com",
+    "description": "Video oyunları, incelemeler ve e-spor haberleri.",
+    "categories": [
+      "GAMING",
+      "CULTURE"
+    ],
+    "tags": [
+      "gaming",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-full-program-i-ndir-full-programlar-",
+    "title": "Full Program İndir Full Programlar İndir – Oyun indir",
+    "url": "https://www.fullprogramlarindir.net/feed",
+    "siteUrl": "https://www.fullprogramlarindir.net",
+    "description": "Full Program İndir Oyun İndir - Film Android Ücretsiz",
+    "categories": [
+      "GAMING",
+      "TECH"
+    ],
+    "tags": [
+      "gaming",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-hayat-m-z-oyun-oyun-haberleri-i-ncel",
+    "title": "Hayatımız Oyun | Oyun Haberleri, İncelemeler ve Rehberler",
+    "url": "https://www.hayatimizoyun.com/feed/",
+    "siteUrl": "https://www.hayatimizoyun.com",
+    "description": "Oyun haberleri! Türkiye'nin en büyük oyun haber sitesi HayatimizOyun.com üzerinden en güncel oyun, teknoloji haberleri ve oyun incelemelerini bulabilirsiniz.",
+    "categories": [
+      "GAMING",
+      "TECH"
+    ],
+    "tags": [
+      "gaming",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-ign-t-rkiye",
+    "title": "IGN Türkiye",
+    "url": "https://tr.ign.com/feed.xml",
+    "siteUrl": "https://tr.ign.com",
+    "description": "Video oyunları, incelemeler ve e-spor haberleri.",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "tr-merlin-in-kazan",
+    "title": "Merlin'in Kazanı",
+    "url": "https://www.merlininkazani.com/rss/",
+    "siteUrl": "https://www.merlininkazani.com",
+    "description": "Video oyunları, incelemeler, e-spor ve donanım haberleri.",
+    "categories": [
+      "GAMING",
+      "TECH"
+    ],
+    "tags": [
+      "oyun",
+      "gaming",
+      "espor"
+    ]
+  },
+  {
+    "id": "tr-merlin-in-kazan-2",
+    "title": "Merlin'in Kazanı",
+    "url": "https://www.merlininkazani.com/feed/",
+    "siteUrl": "https://www.merlininkazani.com",
+    "description": "Merlin'in Kazanı son haberler, incelemeler ve rehberler",
+    "categories": [
+      "GAMING",
+      "NEWS"
+    ],
+    "tags": [
+      "gaming",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-misternoob",
+    "title": "MisteRNOOB",
+    "url": "https://www.misternoob.com/feed/",
+    "siteUrl": "https://www.misternoob.com",
+    "description": "Hayatı Oyun Olanların Platformu",
+    "categories": [
+      "GAMING"
+    ],
+    "tags": [
+      "gaming"
+    ]
+  },
+  {
+    "id": "tr-oyunceviri-net",
+    "title": "OyunCeviri.net",
+    "url": "https://www.oyunceviri.com/feed/",
+    "siteUrl": "https://www.oyunceviri.net",
+    "description": "PC Oyunları Türkçe Yamaları, Playstation Türkçe Yamaları ve birbirinden özel Türkçe Yamalar sadece Oyun Çeviri arşivlerinde...",
+    "categories": [
+      "GAMING",
+      "TECH"
+    ],
+    "tags": [
+      "gaming",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-turkmmo",
+    "title": "Turkmmo",
+    "url": "https://www.turkmmo.com/feed",
+    "siteUrl": "https://www.turkmmo.com",
+    "description": "MMO, çevrimiçi oyunlar ve e-spor haberleri.",
+    "categories": [
+      "GAMING",
+      "SCIENCE"
+    ],
+    "tags": [
+      "gaming",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-turuncu-levye",
+    "title": "Turuncu Levye",
+    "url": "https://www.turunculevye.com/feed/",
+    "siteUrl": "https://www.turunculevye.com",
+    "description": "Oyun Haberleri, Oyun İncelemeleri, Oyun Videoları",
+    "categories": [
+      "GAMING",
+      "NEWS"
+    ],
+    "tags": [
+      "gaming",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-warezturkey-program-indir-film-i-ndi",
+    "title": "WarezTurkey | Program indir - Film İndir - Oyun indir",
+    "url": "https://www.warezturkey.me/rss.xml",
+    "siteUrl": "https://www.warezturkey.me/",
+    "description": "Warezturkey 2008 itibarı ile hizmet veren, kaliteli, güvenilir full sürüm program indirme, film, dizi, görsel eğitim, işletim sistemi ve oyun indirme sitesidir.",
+    "categories": [
+      "GAMING",
+      "CULTURE"
+    ],
+    "tags": [
+      "gaming",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-bbc-news-t-rk-e",
+    "title": "BBC News Türkçe",
+    "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+    "siteUrl": "https://www.bbc.com/turkce",
+    "description": "Türkiye ve dünyadan son dakika haberler, analizler ve özel dosyalar.",
+    "categories": [
+      "NEWS"
+    ],
+    "tags": [
+      "haber",
+      "gündem",
+      "bbc"
+    ]
+  },
+  {
+    "id": "tr-euronews-t-rk-e",
+    "title": "Euronews Türkçe",
+    "url": "https://tr.euronews.com/rss",
+    "siteUrl": "https://tr.euronews.com",
+    "description": "Avrupa ve dünyadan güncel gelişmeler, ekonomi ve toplum haberleri.",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-g-ndem",
+    "title": "Gündem",
+    "url": "https://www.ahaber.com.tr/rss/gundem.xml",
+    "siteUrl": "https://www.ahaber.com.tr",
+    "description": "Son dakika haberleri, gündem, siyaset, ekonomi, spor, magazin, yaşam ve dünyadan en güncel gelişmeleri takip etmek, en renkli galerileri okumak, en son haber videoları ve A...",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-haber7",
+    "title": "Haber7",
+    "url": "http://sondakika.haber7.com/sondakika.rss",
+    "siteUrl": "https://www.haber7.com/",
+    "description": "Haber 7, Türkiye ve dünyadan son dakika haberleri, en son haberler, gazete manşetleri ve köşe yazarları, il il namaz vakitleri; yerel haber, siyaset, spor, ekonomi ve daha...",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-haberler-pop-ler-sinema",
+    "title": "Haberler - Popüler Sinema",
+    "url": "https://www.populersinema.com/rss/haber.xml",
+    "siteUrl": "https://www.populersinema.com/",
+    "description": "Vizyondakiler, eleştiriler, haberler ve röportajlar",
+    "categories": [
+      "NEWS",
+      "CULTURE"
+    ],
+    "tags": [
+      "news",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-haberturk-com-2",
+    "title": "HABERTURK.COM",
+    "url": "https://www.haberturk.com/haberturk.xml",
+    "siteUrl": "https://www.haberturk.com",
+    "description": "Haberler, son dakika haberleri ve günün en son haber başlıkları Habertürk'te! Özel gazete haberleri, güncel gelişmeler ve ekonomi, magazin, gündem, spor haberi Türkiye'nin...",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-i-z-gazete-i-zmir-haberleri-son-daki",
+    "title": "İz Gazete - İzmir Haberleri - Son Dakika Haberler",
+    "url": "https://www.izgazete.net/rss",
+    "siteUrl": "https://www.izgazete.net",
+    "description": "İz Gazete, İzmir haberleri, son dakika izmir haberleri, güncel ve en son haberler, ege haberleri, spor, ekonomi, siyaset, magazin, İzmir Büyükşehir Belediyesi haberleri",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-medyascope",
+    "title": "Medyascope",
+    "url": "https://medyascope.tv/feed/",
+    "siteUrl": "https://medyascope.tv/",
+    "description": "Güncel siyaset, ekonomi ve kültür yayınları.",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-t-m-haberler",
+    "title": "Tüm Haberler",
+    "url": "https://tr.investing.com/rss/news.rss",
+    "siteUrl": "https://tr.investing.com",
+    "description": "Investing.com Türkiye - Gerçek zamanlı döviz kurları, portföy takibi, finans haberleri, canlı piyasa fiyatları ve daha fazlasını sunar.",
+    "categories": [
+      "NEWS",
+      "ECONOMY"
+    ],
+    "tags": [
+      "news",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-arkeofili",
+    "title": "Arkeofili",
+    "url": "https://arkeofili.com/feed/",
+    "siteUrl": "https://arkeofili.com/",
+    "description": "Arkeoloji, antropoloji ve tarih keşifleri.",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-bilim-ne-g-zel-lan",
+    "title": "Bilim Ne Güzel Lan",
+    "url": "https://bilimneguzellan.net/feed/",
+    "siteUrl": "https://bilimneguzellan.net",
+    "description": "İngiliz biyoteknoloji şirketi Oxitec, genetiği değiştirilmiş sivrisineklerini Florida Keys adalarında doğaya salmış [1]. Bu konu bir süperkahraman çizgi romanının açılışı...",
+    "categories": [
+      "SCIENCE",
+      "TECH"
+    ],
+    "tags": [
+      "science",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-bilim-ve-gelecek",
+    "title": "Bilim ve Gelecek",
+    "url": "https://bilimvegelecek.com.tr/index.php/feed",
+    "siteUrl": "https://bilimvegelecek.com.tr",
+    "description": "Aylık bilim, kültür ve politika dergisi",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-bilim-felsefe-din",
+    "title": "Bilim-Felsefe-Din",
+    "url": "http://bilimfelsefedin.blogspot.com/feeds/posts/default",
+    "siteUrl": "http://bilimfelsefedin.blogspot.com/",
+    "description": "Bilim, felsefe, din, spor, sanat, kültür, müzik, siyaset, tarih vb. konulardaki düşüncelerim, yorumlarım...",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-bilim-org",
+    "title": "Bilim.org",
+    "url": "https://www.bilim.org/feed/",
+    "siteUrl": "https://www.bilim.org",
+    "description": "Türkiye'nin Bilim Sitesi",
+    "categories": [
+      "SCIENCE"
+    ],
+    "tags": [
+      "science"
+    ]
+  },
+  {
+    "id": "tr-cumhuriyet-gazetesi-uzay",
+    "title": "Cumhuriyet Gazetesi - Uzay",
+    "url": "https://www.cumhuriyet.com.tr/rss/uzay",
+    "siteUrl": "https://www.cumhuriyet.com.tr/uzay",
+    "description": "Cumhuriyet sadece haber verir. • @TVCumhuriyet • @CumKitap • @KitapKulubu • @SporCumhuriyet • @CumhuriyetYasam • @EgeCumhuriyet • @CumhuriyetPazar",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-evrim-a-ac",
+    "title": "Evrim Ağacı",
+    "url": "https://evrimagaci.org/rss.xml",
+    "siteUrl": "https://evrimagaci.org",
+    "description": "Popüler bilim, evrim, fizik, uzay ve doğa üzerine kapsamlı içerikler.",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "bilim",
+      "evrim",
+      "uzay"
+    ]
+  },
+  {
+    "id": "tr-ger-ek-bilim",
+    "title": "Gerçek Bilim",
+    "url": "https://www.gercekbilim.com/feed/",
+    "siteUrl": "https://www.gercekbilim.com/",
+    "description": "Bilim Ve Teknoloji Günlüğü",
+    "categories": [
+      "SCIENCE",
+      "TECH"
+    ],
+    "tags": [
+      "science",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-g-r-n-m-say-17",
+    "title": "Görünüm , Sayı 17",
+    "url": "https://dergipark.org.tr/tr/pub/gorunum/rss/lastissue/tr",
+    "siteUrl": "https://dergipark.org.tr/tr/pub/gorunum",
+    "description": "Görünüm Sanat Tasarım ve Sosyal Bilimler Dergisi (Journal of Art, Design & Social Sciences), Kocaeli Üniversitesi Güzel Sanatlar Fakültesi tarafından Türkçe ve İngilizce...",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-i-in-detay-haber",
+    "title": "İşin Detayı Haber",
+    "url": "https://www.isindetayi.com/rss/gastronomi",
+    "siteUrl": "https://www.isindetayi.com",
+    "description": "Haberler ve ekonomide son dakika gelişmeleri türkiyenin uluslararası en çok takip edilen flash haber sitesi İşin Detayı Haber",
+    "categories": [
+      "SCIENCE",
+      "ECONOMY"
+    ],
+    "tags": [
+      "science",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-kesifasya-com",
+    "title": "KesifAsya.com",
+    "url": "https://kesifasya.com/feed/",
+    "siteUrl": "https://kesifasya.com",
+    "description": "Asya'nın doğasını, tarihini ve sanatsal güzelliklerini keşfedin! Manhwa, Manga ve Anime önerileriyle unutulmaz bir yolculuğa hazır olun!",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-popular-science-t-rkiye",
+    "title": "Popular Science Türkiye",
+    "url": "https://popsci.com.tr/feed/",
+    "siteUrl": "https://popsci.com.tr/",
+    "description": "Bilim, uzay, teknoloji ve gelecek üzerine haberler.",
+    "categories": [
+      "SCIENCE",
+      "TECH"
+    ],
+    "tags": [
+      "science",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-trt-haber-bilim-teknoloji",
+    "title": "TRT Haber - Bilim Teknoloji",
+    "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
+    "siteUrl": "https://www.trthaber.com/",
+    "description": "Bilim ve teknoloji gelişmeleri.",
+    "categories": [
+      "SCIENCE",
+      "TECH"
+    ],
+    "tags": [
+      "science",
+      "tech"
+    ]
+  },
+  {
+    "id": "tr-uzay-org",
+    "title": "UZAY.ORG",
+    "url": "https://uzay.org/feed/",
+    "siteUrl": "https://uzay.org",
+    "description": "En son uzay araştırmaları, bilimsel yenilikler, havacılık ve astronomi haberleri. Uzay.org ile insanlığın son sınırındaki gelişmeleri keşfedin.",
+    "categories": [
+      "SCIENCE",
+      "NEWS"
+    ],
+    "tags": [
+      "science",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-yedik-ta-tarih-ve-k-lt-r-dergisi",
+    "title": "Yedikıta Tarih ve Kültür Dergisi",
+    "url": "https://yedikita.com.tr/feed/",
+    "siteUrl": "https://yedikita.com.tr",
+    "description": "Tarih ve Kültür Dergisi",
+    "categories": [
+      "SCIENCE",
+      "CULTURE"
+    ],
+    "tags": [
+      "science",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-bbcturkce-com-bilim-ve-teknoloji",
+    "title": "BBCTurkce.com | Bilim ve Teknoloji",
+    "url": "https://www.bbc.com/turkce/konular/science_and_technology/index.xml",
+    "siteUrl": "https://bbc.com",
+    "description": "The best of the BBC, with the latest news and sport headlines, weather, TV & radio highlights and much more from across the whole of BBC Online.",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-bilgeadam-teknoloji-medium",
+    "title": "BilgeAdam Teknoloji - Medium",
+    "url": "https://medium.com/feed/batech",
+    "siteUrl": "https://medium.com/batech?source=rss----e8dae4ac92ae---4",
+    "description": "BilgeAdam Teknoloji yazılım geliştiricilerinin deneyimlediği makalelerinin bir çatı altında toplandığı tüm yazılım geliştiricilerin faydalanması için oluşturduğu paylaşım...",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "tech",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-chip-online-donan-m-ve-teknoloji-mak",
+    "title": "CHIP Online - Donanım ve Teknoloji Makaleleri",
+    "url": "https://servis.chip.com.tr/chiponline-donanim.xml",
+    "siteUrl": "https://www.chip.com.tr",
+    "description": "Teknoloji dünyasında yaşanan tüm gelişmelerin, en son teknoloji haberlerinin, cep telefonu incelemelerinin ve güncel makalelerin ilk adresi; CHIP Online!",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-digital-report",
+    "title": "Digital Report",
+    "url": "https://digitalreport.com.tr/feed/",
+    "siteUrl": "https://digitalreport.com.tr",
+    "description": "Güncel teknoloji, şirket, girişim, e-ticaret, fintech, güvenlik, marka, pazarlama, insan kaynakları haber ve makaleleri, Digital Report dergisi.",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "tech",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-dijital-webrazzi",
+    "title": "Dijital - Webrazzi",
+    "url": "https://webrazzi.com/kategori/dijital/feed",
+    "siteUrl": "https://webrazzi.com/kategori/dijital/",
+    "description": "Girişimcilik, teknoloji, sosyal medya",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "tech",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-dijitaliyidir",
+    "title": "dijitaliyidir",
+    "url": "https://dijitaliyidir.com/feed/",
+    "siteUrl": "https://dijitaliyidir.com/",
+    "description": "Teknoloji, Yapay Zeka ve Bilim Haberleri | Dijitaliyidir",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-donan-m-g-nl",
+    "title": "Donanım Günlüğü",
+    "url": "https://donanimgunlugu.com/feed",
+    "siteUrl": "https://donanimgunlugu.com",
+    "description": "Türkiye'nin en güncel teknoloji haberleri",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-donan-mhaber-t-rkiye-nin-lider-tekno",
+    "title": "DonanımHaber - Türkiye'nin Lider Teknoloji Sitesi",
+    "url": "https://www.donanimhaber.com/rss/tum/",
+    "siteUrl": "https://www.donanimhaber.com/",
+    "description": "Teknolojinin nabzı Türkiye'nin lider teknoloji sitesi DH'de atıyor! Tıklayın, teknolojiye dair tüm gelişmeleri teknoloji sitesi DonanımHaber'le takip edin.",
+    "categories": [
+      "TECH",
+      "GAMING"
+    ],
+    "tags": [
+      "tech",
+      "gaming"
+    ]
+  },
+  {
+    "id": "tr-f5haber-com-rss",
+    "title": "F5Haber.com Rss",
+    "url": "https://www.f5haber.com/export/rss",
+    "siteUrl": "https://www.f5haber.com",
+    "description": "F5Haber.com'da tüm son dakika haberlerine anında ulaşabilirsiniz. Gazeteler, haberler, spor, ekonomi, magazin, politika, teknoloji haberleri...",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "tech",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-gecbunlari",
+    "title": "GecBunlari",
+    "url": "https://gecbunlari.com/feed/",
+    "siteUrl": "https://gecbunlari.com/",
+    "description": "Teknoloji Haberleri Ve İncelemeleri",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-giri-imcilik-startup-ve-teknoloji-ha",
+    "title": "Girişimcilik, Startup ve Teknoloji Haberleri",
+    "url": "https://foundern.com/feed/",
+    "siteUrl": "https://foundern.com",
+    "description": "Türkiye'nin girişimcilik, startup ve teknoloji haberleri kaynağı. En güncel girişimcilik ve startup gelişmelerini, derinlemesine analizleri ve ilham veren hikayeleri keşfedin.",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "tech",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-g-ncel-teknoloji",
+    "title": "Güncel Teknoloji",
+    "url": "https://guncelteknoloji.com/feed/",
+    "siteUrl": "https://guncelteknoloji.com",
+    "description": "Güncel teknoloji haberleri için bizi takip edin. Donanım, yazılım, akıllı telefon, tablet, oyun gibi tüm teknolojik gelişmelerden haberdar olun.",
+    "categories": [
+      "TECH",
+      "GAMING"
+    ],
+    "tags": [
+      "tech",
+      "gaming"
+    ]
+  },
+  {
+    "id": "tr-herkese-bilim-teknoloji",
+    "title": "Herkese Bilim Teknoloji",
+    "url": "https://www.herkesebilimteknoloji.com/feed",
+    "siteUrl": "https://www.herkesebilimteknoloji.com/",
+    "description": "Türkiye'nin günlük bilim, kültür ve eleştirel düşünce portalı",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-indir-com-teknoloji-haberleri",
+    "title": "indir.com teknoloji haberleri",
+    "url": "https://www.indir.com/rss/haber",
+    "siteUrl": "https://www.indir.com/haberler/",
+    "description": "Teknoloji Anayasa Mahkemesi, telefon kullanıcılarının lehine bir karar verdi Teknoloji Meta’ya, 11,8 milyar dolarlık dev ceza! Donanım İnternet Teknoloji",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-k-sa-dalga",
+    "title": "Kısa Dalga",
+    "url": "https://kisadalga.net/service/rss.php",
+    "siteUrl": "https://kisadalga.net/",
+    "description": "En güncel haberler, son dakika haberleri, video, podcast ve özel haberler Kısa Dalga’da. Kaliteli politika, ekonomi, spor, teknoloji, magazin, sağlık haberleri",
+    "categories": [
+      "TECH",
+      "ECONOMY"
+    ],
+    "tags": [
+      "tech",
+      "economy"
+    ]
+  },
+  {
+    "id": "tr-log-teknoloji-haberleri",
+    "title": "LOG Teknoloji Haberleri",
+    "url": "https://www.log.com.tr/feed/",
+    "siteUrl": "https://www.log.com.tr/",
+    "description": "Teknoloji haberleri, otomobil haberleri, teknolojik ürün incelemeleri, videolar, popüler-bilim ve yaşam kültürü; hepsi LOG'da!",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-manifold",
+    "title": "Manifold",
+    "url": "https://manifold.press/rss",
+    "siteUrl": "http://manifold.press",
+    "description": "Tasarım, teknoloji, sanat ve gündelik hayat üzerine denemeler",
+    "categories": [
+      "TECH",
+      "CULTURE"
+    ],
+    "tags": [
+      "tech",
+      "culture"
+    ]
+  },
+  {
+    "id": "tr-moletik",
+    "title": "Moletik",
+    "url": "https://moletik.com/feed/",
+    "siteUrl": "https://moletik.com",
+    "description": "Güncel Bilimsel Haberler ve Teknolojik Yenilikler",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-ntv-teknoloji",
+    "title": "NTV - Teknoloji",
+    "url": "https://www.ntv.com.tr/teknoloji.rss",
+    "siteUrl": "https://ntv.com.tr",
+    "description": "NTV teknoloji ve dijital dünya haberleri.",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-savunmatr",
+    "title": "SavunmaTR",
+    "url": "https://www.savunmatr.com/feed/",
+    "siteUrl": "https://www.savunmatr.com",
+    "description": "Haber, Güncel Haberler, Son Dakika Haberleri, Türkiye, Dünya, Politika, Ekonomi, Döviz, Borsa, siyaset, Bilim Teknoloji, İstanbul, TV, savunma, savunma sanayi, savunma...",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-shiftdelete-net",
+    "title": "ShiftDelete.Net",
+    "url": "https://shiftdelete.net/feed",
+    "siteUrl": "https://shiftdelete.net",
+    "description": "Teknoloji gündemi, ürün incelemeleri ve rehberler.",
+    "categories": [
+      "TECH"
+    ],
+    "tags": [
+      "teknoloji",
+      "inceleme",
+      "mobil"
+    ]
+  },
+  {
+    "id": "tr-sihirli-elma",
+    "title": "Sihirli Elma",
+    "url": "https://www.sihirlielma.com/feed",
+    "siteUrl": "https://www.sihirlielma.com/",
+    "description": "Teknoloji haberleri, 30 saniyede.",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-techolay",
+    "title": "Techolay",
+    "url": "https://techolay.net/feed/",
+    "siteUrl": "https://techolay.net",
+    "description": "Teknoloji Haberleri, Ürün İncelemeleri ve Dahası",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-techturco",
+    "title": "TechTurco",
+    "url": "https://www.techturco.com/rss",
+    "siteUrl": "https://www.techturco.com",
+    "description": "Telefon, yapay zeka, yazılım, oyun ve otomobil dünyasından son dakika teknoloji haberleri, incelemeler ve gelişmeler. Güncel haber akışı burada.",
+    "categories": [
+      "TECH",
+      "GAMING"
+    ],
+    "tags": [
+      "tech",
+      "gaming"
+    ]
+  },
+  {
+    "id": "tr-teknoblog",
+    "title": "Teknoblog",
+    "url": "https://www.teknoblog.com/feed/",
+    "siteUrl": "https://www.teknoblog.com/",
+    "description": "Güncel teknoloji haberleri ve dijital yaşam rehberi.",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-teknodiot",
+    "title": "teknodiot",
+    "url": "https://teknodiot.com/feed",
+    "siteUrl": "https://teknodiot.com",
+    "description": "Teknoloji Haberleri ve Video İncelemeler",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-teknoloji-haberleri-en-son-haber",
+    "title": "Teknoloji Haberleri - En Son Haber",
+    "url": "https://www.ensonhaber.com/rss/teknoloji.xml",
+    "siteUrl": "https://www.ensonhaber.com/teknoloji",
+    "description": "Haber bu adreste okunur son haberler için Türkiye'nin en iyi haber sitesi Ensonhaber.",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-teknoloji-haberleri-megabayt",
+    "title": "Teknoloji Haberleri - Megabayt",
+    "url": "https://www.megabayt.com/rss/news",
+    "siteUrl": "https://www.megabayt.com",
+    "description": "Teknoloji haberleri, son dakika teknoloji gelişmeleri, bilim teknik ile ilgili tüm sıcak gelişmeler Megabayt Teknoloji'de.",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-teknolojioku-rss",
+    "title": "Teknolojioku Rss",
+    "url": "https://www.teknolojioku.com/export/rss",
+    "siteUrl": "https://www.teknolojioku.com",
+    "description": "Teknoloji haberleri, Türkiye ve dünyadan en son teknolojik gelişmeleri rss servisimiz üzerinden takip edin.",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-t-rkiye-yapay-zeka-i-nisiyatifi",
+    "title": "Türkiye Yapay Zeka İnisiyatifi",
+    "url": "https://turkiye.ai/feed/",
+    "siteUrl": "https://turkiye.ai",
+    "description": "Türkiye Yapay Zeka İnisiyatifi (TRAI) ülkemizde, yapay zeka teknolojileri ile ilgili farkındalığı artıran, bu alandaki ekosistemin ve iş birliklerinin gelişmesine önemli...",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "tech",
+      "science"
+    ]
+  },
+  {
+    "id": "tr-voicetekno",
+    "title": "VoiceTekno",
+    "url": "https://voicetekno.com/feed/",
+    "siteUrl": "https://voicetekno.com",
+    "description": "Güncel teknoloji haberleri, özgün içerikler, incelemeler",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  },
+  {
+    "id": "tr-webtekno",
+    "title": "Webtekno",
+    "url": "https://www.webtekno.com/rss.xml",
+    "siteUrl": "https://www.webtekno.com",
+    "description": "Teknoloji, mobil, bilim ve internet kültürü haberleri.",
+    "categories": [
+      "TECH",
+      "SCIENCE"
+    ],
+    "tags": [
+      "teknoloji",
+      "mobil",
+      "bilim"
+    ]
+  },
+  {
+    "id": "tr-yaz-l-m-uygulama-ve-teknoloji-haberl",
+    "title": "Yazılım, uygulama ve teknoloji haberleri",
+    "url": "https://www.indir.com/haber/feed/",
+    "siteUrl": "https://www.indir.com/haber",
+    "description": "indir.com haber",
+    "categories": [
+      "TECH",
+      "NEWS"
+    ],
+    "tags": [
+      "tech",
+      "news"
+    ]
+  }
+]
