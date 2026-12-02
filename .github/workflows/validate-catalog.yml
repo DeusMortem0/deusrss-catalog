@@ -20,7 +20,39 @@ jobs:
           import json
           from pathlib import Path
 
-          valid_cats = {"NEWS", "TECH", "SCIENCE", "ECONOMY", "CULTURE", "GAMING"}
+          subcat_parent = {
+              "NATIONAL": "NEWS", "WORLD": "NEWS", "POLITICS": "NEWS", "BREAKING": "NEWS",
+              "FOOTBALL": "SPORTS", "BASKETBALL": "SPORTS", "VOLLEYBALL": "SPORTS", "MOTORSPORT": "SPORTS", "OTHER_SPORTS": "SPORTS",
+              "CONSUMER_TECH": "TECH", "SOFTWARE_DEV": "TECH", "AI_DATA": "TECH", "CYBERSECURITY": "TECH",
+              "SPACE": "SCIENCE", "PHYSICS_NATURE": "SCIENCE", "ARCHAEOLOGY": "SCIENCE", "POPULAR_SCIENCE": "SCIENCE",
+              "MACROECONOMY": "ECONOMY", "BUSINESS": "ECONOMY", "STARTUPS": "ECONOMY", "MARKETS": "ECONOMY",
+              "PERSONAL_FINANCE": "FINANCE", "STOCKS": "FINANCE", "CRYPTO": "FINANCE", "BANKING": "FINANCE",
+              "PC_CONSOLE": "GAMING", "ESPORTS": "GAMING", "MOBILE_GAMES": "GAMING", "INDIE_RETRO": "GAMING",
+              "ARTS": "CULTURE", "PHOTOGRAPHY": "CULTURE", "THEATER_STAGE": "CULTURE", "MEDIA_POP": "CULTURE",
+              "MOVIES": "CINEMA", "TV_SERIES": "CINEMA", "REVIEWS": "CINEMA", "ANIMATION": "CINEMA",
+              "ROCK_INDIE": "MUSIC", "POP_CHARTS": "MUSIC", "ELECTRONIC": "MUSIC", "CLASSICAL_JAZZ": "MUSIC",
+              "BOOK_REVIEWS": "BOOKS", "FICTION_POETRY": "BOOKS", "PUBLISHING": "BOOKS", "COMICS": "BOOKS",
+              "ANCIENT_HISTORY": "HISTORY", "MODERN_HISTORY": "HISTORY", "CULTURAL_HERITAGE": "HISTORY", "MILITARY_HISTORY": "HISTORY",
+              "MEDICINE": "HEALTH", "FITNESS": "HEALTH", "MENTAL_HEALTH": "HEALTH", "PUBLIC_HEALTH": "HEALTH",
+              "UNIVERSITY": "EDUCATION", "EDTECH": "EDUCATION", "CAREER": "EDUCATION", "EXAMS_SCHOOL": "EDUCATION",
+              "CAR_REVIEWS": "AUTOMOTIVE", "EV_MOBILITY": "AUTOMOTIVE", "MOTORCYCLES": "AUTOMOTIVE", "AUTO_INDUSTRY": "AUTOMOTIVE",
+              "CLIMATE": "ENVIRONMENT", "RENEWABLE": "ENVIRONMENT", "WILDLIFE": "ENVIRONMENT", "SUSTAINABILITY": "ENVIRONMENT",
+              "DESTINATIONS": "TRAVEL", "AVIATION_TRANSIT": "TRAVEL", "OUTDOOR_ADVENTURE": "TRAVEL", "BUDGET_TIPS": "TRAVEL",
+              "RECIPES": "FOOD", "RESTAURANTS": "FOOD", "COFFEE_TEA": "FOOD", "PASTRY_BAKING": "FOOD",
+              "ARCHITECTURE": "DESIGN", "INTERIOR": "DESIGN", "GRAPHIC_UI": "DESIGN", "INDUSTRIAL_DESIGN": "DESIGN",
+              "FAMILY_HOME": "LIFESTYLE", "FASHION": "LIFESTYLE", "HOBBIES": "LIFESTYLE", "PETS": "LIFESTYLE",
+          }
+          valid_cats = set(subcat_parent.values())
+
+          def norm_dedup(url: str) -> str:
+              u = url.strip().lower()
+              for prefix in ("https://", "http://"):
+                  if u.startswith(prefix):
+                      u = u[len(prefix):]
+              if u.startswith("www."):
+                  u = u[4:]
+              return u.rstrip("/")
+
           manifest = json.loads(Path("catalog/manifest.json").read_text(encoding="utf-8"))
           assert manifest.get("version") == 1
           langs = manifest.get("languages", [])
@@ -33,14 +65,22 @@ jobs:
               items = json.loads(path.read_text(encoding="utf-8"))
               assert isinstance(items, list) and len(items) > 0
               seen_ids = set()
+              cat_counts = {c: 0 for c in valid_cats}
               for item in items:
                   for key in ("id", "title", "url", "categories"):
                       assert item.get(key), f"Missing {key} in {item}"
                   assert item["id"] not in seen_ids, f"Duplicate id: {item['id']}"
                   seen_ids.add(item["id"])
-                  norm_url = item["url"].strip().lower().rstrip("/")
-                  assert norm_url not in seen_urls, f"Duplicate url: {item['url']}"
-                  seen_urls.add(norm_url)
+                  nu = norm_dedup(item["url"])
+                  assert nu not in seen_urls, f"Duplicate url: {item['url']}"
+                  seen_urls.add(nu)
                   assert all(c in valid_cats for c in item["categories"]), f"Invalid category in {item}"
-              print(f"Validated {path}: {len(items)} feeds")
+                  for c in item["categories"]:
+                      cat_counts[c] += 1
+                  for s in item.get("subcategories", []):
+                      assert s in subcat_parent, f"Invalid subcategory {s} in {item}"
+                      assert subcat_parent[s] in item["categories"], f"Parent mismatch for {s} in {item}"
+              low = {c: n for c, n in cat_counts.items() if n < 20}
+              assert not low, f"Categories under 20 in {path}: {low}"
+              print(f"Validated {path}: {len(items)} feeds across {len(valid_cats)} categories")
           EOF
