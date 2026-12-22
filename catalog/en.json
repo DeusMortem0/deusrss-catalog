@@ -9941,6 +9941,22 @@
     ]
   },
   {
+    "id": "en-patterns-by-anriku",
+    "title": "Patterns by Anriku",
+    "url": "https://anriku.com/en/patterns/feed.xml",
+    "siteUrl": "https://anriku.com",
+    "categories": [
+      "TECH"
+    ],
+    "subcategories": [
+      "SOFTWARE_DEV"
+    ],
+    "tags": [
+      "software_dev",
+      "tech"
+    ]
+  },
+  {
     "id": "en-phandroid",
     "title": "Phandroid",
     "url": "http://feeds2.feedburner.com/AndroidPhoneFans",
